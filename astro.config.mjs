@@ -9,7 +9,7 @@ import rehypeExternalLinks from 'rehype-external-links';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://arden.nl',
+  site: 'https://ardenlab.dev',
   integrations: [react(), mdx(), sitemap()],
   markdown: {
     // The design's code blocks are unhighlighted paper-2 panels; plain

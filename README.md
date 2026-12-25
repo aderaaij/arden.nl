@@ -1,6 +1,6 @@
-# arden.nl
+# ardenlab.dev
 
-Source for [arden.nl](https://arden.nl), my personal site and writing.
+Source for [ardenlab.dev](https://ardenlab.dev), my personal site and writing.
 
 ## Stack
 
